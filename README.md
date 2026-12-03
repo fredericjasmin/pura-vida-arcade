@@ -2,7 +2,7 @@
 
 Minijuego en Stellar Testnet: subí volcanes de Costa Rica, juntá puntos y bajá antes de que hagan erupción.
 
-- **Jugar:** _(enlace del frontend)_
+- **Jugar:** https://pura-vida-arcade.vercel.app
 - **Contrato en Testnet:** `CAONCW2MYU5JAL36KSCXKP2I74Q6I3VAKZHNQIS4PV4TUB2E3WAHTR6G`
   ([ver en Stellar Lab](https://lab.stellar.org/r/testnet/contract/CAONCW2MYU5JAL36KSCXKP2I74Q6I3VAKZHNQIS4PV4TUB2E3WAHTR6G))
 
